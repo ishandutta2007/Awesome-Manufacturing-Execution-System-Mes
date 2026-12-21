@@ -1,6 +1,12 @@
-# Awesome-Manufacturing-Execution-System-Mes
+![Awesome Manufacturing Execution System (MES) Banner](assets/banner.svg)
 
-## Top Manufacturing Execution System (MES) Ecosystem
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🏭 Awesome-Manufacturing-Execution-System-Mes
+
+## 🚀 Top Manufacturing Execution System (MES) Ecosystem
 
 
 
@@ -40,89 +46,116 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global Manufacturing Execution System (MES) market is estimated at **$16.5B–$17.3B in 2025** and projected to reach **$18.5B–$18.9B in 2026** (growing at ~9%–12% CAGR). The sector is **fragmented to moderately fragmented** rather than winner-take-all: the top 5 enterprise vendors (including Siemens, Rockwell Automation, SAP, Dassault Systèmes, and AVEVA) hold roughly 25%–35% of the market combined, while 300+ specialized and regional vendors serve distinct vertical workflows across discrete, process, and regulated manufacturing.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Manufacturing-Execution-System-Mes**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new MES tools
+- 📢 **Share** it with your manufacturing, IIoT, and operations network
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+--- | :---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Manufacturing-Execution-System-Mes**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new MES tools
+- 📢 **Share** it with your manufacturing, IIoT, and operations network
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+--- | :---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Manufacturing-Execution-System-Mes**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new MES tools
+- 📢 **Share** it with your manufacturing, IIoT, and operations network
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+--- | :---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Manufacturing-Execution-System-Mes**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new MES tools
+- 📢 **Share** it with your manufacturing, IIoT, and operations network
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+--- | :---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Manufacturing-Execution-System-Mes**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new MES tools
+- 📢 **Share** it with your manufacturing, IIoT, and operations network
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+--- |
+| **[Siemens Opcenter](https://www.siemens.com/)** | **Enterprise MES portfolio**—production planning, scheduling, quality, and execution for discrete and process industries. Deep integration with Siemens automation and PLM. | ~$87.3B annual revenue (Siemens AG, FY2025; €78.9B+) | Opcenter X / Scheduling Standard cloud tiers start at ~$135–$600+/mo billed annually depending on module depth and user scaling | 30-day free trial for Opcenter Scheduling Standard (APS) and trial pathways for Opcenter X SMB cloud tier |
+| **[SAP Digital Manufacturing](https://www.sap.com/)** | **Enterprise MES integrated with SAP S/4HANA**—production planning, shop-floor execution, quality management, and analytics. Positioned for SAP-centric manufacturers wanting MES within the SAP ecosystem. | ~$40B annual revenue (SAP SE, FY2025; €36.80B) | Starts at ~$105/user/mo (third-party directory estimate; enterprise deals require custom scoping by plant/line) | No public self-serve free tier; non-productive partner/enterprise test & demo tenants available via SAP Sales, plus SAP BTP free-tier sandbox for integration testing |
+| **[GE Proficy](https://www.ge.com/digital/)** | **Industrial software suite**—MES, SCADA, and historian for production visibility and control. Positioned for GE-centric industrial environments. | $38.07B annual revenue (GE Vernova, 2025) | SaaS/enterprise configurations reported starting at ~$3,500–$5,800+/mo | 30-day evaluation trials for individual modules (Proficy Historian, iFIX, CIMPLICITY, CSense); Plant Applications MES requires guided demo |
+| **[Rockwell Automation Plex](https://www.rockwellautomation.com/)** | **Cloud MES for discrete and process manufacturing**—production tracking, quality, traceability, and machine monitoring. Strong for automotive, food and beverage, and industrial manufacturing. | $8.34B annual revenue (Rockwell Automation, FY2025) | Starts at ~$3,000/mo for enterprise cloud packages (plus ~$50,000–$100,000+ implementation for single-plant setups) | No self-serve free trial; guided product demos and custom sandbox environment previews available upon request |
+| **[Dassault DELMIAworks](https://www.3ds.com/)** | **ERP and MES for manufacturers**—production, inventory, and shop-floor control integrated with Dassault's PLM ecosystem. | ~$7.05B annual revenue (Dassault Systèmes, 2025; €6.24B) | Starts at ~$150–$250/user/mo (5-user minimum; ~$25,000+/yr total licensing plus $20,000+ setup) | No self-serve free trial or free tier; guided custom product demos available via Dassault Systèmes or certified resellers |
+| **[AVEVA MES](https://www.aveva.com/)** | **MES within AVEVA's industrial software portfolio**—production management, quality, and performance analytics. | ~$1.2B–$1.56B annual revenue (acquired by Schneider Electric at ~£9.9B valuation) | AVEVA Flex subscription entry configurations estimated starting at ~$500+/mo (enterprise deployments scoped by users/modules) | No self-serve free trial for full MES suite; trial/development environments available for lighter tools like InTouch HMI, guided demo for MES |
+| **[Epicor MES](https://www.epicor.com/)** | **MES integrated with Epicor ERP**—production tracking, scheduling, and quality for Epicor customers. | ~$1.2B–$1.25B annual revenue ($1B+ ARR; $4.7B PE valuation) | Initial deployments (licenses, machine connections, setup) start at ~$25,000–$250,000+ depending on machine/node count | No self-serve free trial or pilot; customized live demos and guided walkthroughs available upon request |
+| **[Tulip](https://tulip.co/)** | **Frontline operations platform**—no-code app builder for shop-floor workflows, quality checks, and production tracking. Positioned for manufacturers wanting flexible, tablet-first MES without heavy IT involvement. | $1.3B valuation (Series D, Jan 2026) | Essentials plan starts at $100/interface/mo billed annually (10-interface minimum = ~$1,000/mo floor); Professional at $250/interface/mo | No self-serve free trial or permanent free tier; personalized product demos, self-guided virtual tours, and sales-assisted pilot options |
+| **[Critical Manufacturing](https://www.criticalmanufacturing.com/)** | **MES for complex, high-tech manufacturing**—semiconductor, electronics, medical devices, and precision engineering. Positioned for manufacturers needing advanced traceability and process control. | ~$43.9M estimated annual revenue (subsidiary of ASMPT) | Scalable subscription programs (e.g., SMT/electronics assembly) scoped by plant/modules; enterprise deployments typically start at $25,000+/yr | No self-serve free trial or free version; personalized product demonstrations and custom scoping available via sales |
+| **[Inductive Automation Ignition](https://inductiveautomation.com/)** | **Industrial application platform**—SCADA, HMI, and MES capabilities. **Ignition 8.3** exposes an OpenAPI-compliant REST API for configuration, tags, projects, and modules. Positioned for manufacturers wanting an integrated SCADA + MES platform with unlimited licensing. | ~$25M–$45M estimated annual revenue (bootstrapped, privately held) | Base Ignition Platform server license starts at ~$1,200 flat-rate (unlimited tags, clients, and concurrent users; add-on modules extra) | Unlimited-reset 2-hour evaluation mode: full platform with all modules runs free for 2 hours at a time and can be manually reset indefinitely |
 
 
 
-- **[SAP Digital Manufacturing](https://www.sap.com/)**  
+## 🔓 Open-Source GitHub Projects
 
-  **Enterprise MES integrated with SAP S/4HANA**—production planning, shop-floor execution, quality management, and analytics. Positioned for SAP-centric manufacturers wanting MES within the SAP ecosystem.
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  **Open-source ERP with built-in Manufacturing & MES modules**—GPL-3.0, Python/Frappe + MariaDB. Covers Bills of Materials (BoM), work orders, job cards, workstation scheduling, capacity planning, quality inspection, and real-time shop-floor tracking.
 
+- **[FUXA](https://github.com/frangoteam/FUXA)** [![GitHub stars](https://img.shields.io/github/stars/frangoteam/FUXA?style=social&color=white)](https://github.com/frangoteam/FUXA/stargazers)  
+  **Open-source web-based Process Visualization (SCADA/HMI/Dashboard)**—MIT, Node.js + Angular. Connects to PLCs and industrial devices via OPC UA, Modbus, MQTT, and S7 to build real-time shop-floor dashboards and MES-adjacent operator interfaces.
 
+- **[Carbon](https://github.com/crbnos/carbon)** [![GitHub stars](https://img.shields.io/github/stars/crbnos/carbon?style=social&color=white)](https://github.com/crbnos/carbon/stargazers)  
+  **Open-source ERP, MES, and QMS for manufacturing**—AGPL-3.0 monorepo designed for complex assembly, contract manufacturing, and configure-to-order. Features ERP, MES, QMS, nested BoM, traceability, MRP, capacity planning, API, webhooks, and **MCP Client/Server** for AI agent integration.
 
-- **[Rockwell Automation Plex](https://www.rockwellautomation.com/)**  
+- **[qcadoo MES](https://github.com/qcadoo/mes)** [![GitHub stars](https://img.shields.io/github/stars/qcadoo/mes?style=social&color=white)](https://github.com/qcadoo/mes/stargazers)  
+  **Open-source production management for small and medium companies**—AGPLv3, combining functions of large ERP systems adapted for SMEs. Community version is open source; commercial version adds full support, SaaS deployment, REST API, ERP/SCADA integrations, Gantt planning, and maintenance planning.
 
-  **Cloud MES for discrete and process manufacturing**—production tracking, quality, traceability, and machine monitoring. Strong for automotive, food and beverage, and industrial manufacturing.
+- **[WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2)** [![GitHub stars](https://img.shields.io/github/stars/SMEWebify/WebErpMesv2?style=social&color=white)](https://github.com/SMEWebify/WebErpMesv2/stargazers)  
+  **Open-source ERP & MES tailored for sheet metal, machining, and mold shops**—React + Laravel + PostgreSQL. Covers quote-to-invoice workflows, routings, BOMs, shop-floor tracking, finite-capacity planning, and quality tracking.
 
-
-
-- **[Tulip](https://tulip.co/)**  
-
-  **Frontline operations platform**—no-code app builder for shop-floor workflows, quality checks, and production tracking. Positioned for manufacturers wanting flexible, tablet-first MES without heavy IT involvement.
-
-
-
-- **[Siemens Opcenter](https://www.siemens.com/)**  
-
-  **Enterprise MES portfolio**—production planning, scheduling, quality, and execution for discrete and process industries. Deep integration with Siemens automation and PLM.
-
-
-
-- **[Dassault DELMIAworks](https://www.3ds.com/)**  
-
-  **ERP and MES for manufacturers**—production, inventory, and shop-floor control integrated with Dassault's PLM ecosystem.
-
-
-
-- **[GE Proficy](https://www.ge.com/digital/)**  
-
-  **Industrial software suite**—MES, SCADA, and historian for production visibility and control. Positioned for GE-centric industrial environments.
-
-
-
-- **[AVEVA MES](https://www.aveva.com/)**  
-
-  **MES within AVEVA's industrial software portfolio**—production management, quality, and performance analytics.
-
-
-
-- **[Epicor MES](https://www.epicor.com/)**  
-
-  **MES integrated with Epicor ERP**—production tracking, scheduling, and quality for Epicor customers.
-
-
-
-- **[Critical Manufacturing](https://www.criticalmanufacturing.com/)**  
-
-  **MES for complex, high-tech manufacturing**—semiconductor, electronics, medical devices, and precision engineering. Positioned for manufacturers needing advanced traceability and process control.
-
-
-
-- **[Inductive Automation Ignition](https://inductiveautomation.com/)**  
-
-  **Industrial application platform**—SCADA, HMI, and MES capabilities. **Ignition 8.3** exposes an OpenAPI-compliant REST API for configuration, tags, projects, and modules . Positioned for manufacturers wanting an integrated SCADA + MES platform with unlimited licensing.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[OpenMES](https://github.com/Mes-Open/OpenMes)**  
-
-  **Open-source, self-hosted MES for small and mid-sized manufacturers**—AGPL-3.0, Laravel + PostgreSQL, single-command Docker deployment . **Core capabilities**: **production planner** with drag-and-drop Gantt-style scheduling across multiple lines (weekly/daily/hourly/monthly views); **work order tracking** with batch production and process templates; **issue and Andon system** with automatic blocking on critical issues; **supervisor dashboard** with real-time KPIs and **OEE** calculated per line and per shift; **traceability** with immutable audit logs and ISO 9001/AS9100-compatible audit trail . **Machine connectivity**: MQTT, Modbus TCP, and OPC UA for machine data collection; REST API; CSV/XLS import from SAP, Odoo, Comarch; PrestaShop connector . **ISA-95 aligned**: Level 3 MES with ISA-95/IEC 62264 hierarchies and MOM coverage . **Licensing**: Core AGPL-3.0; modules AFL-3.0 (permissive, may be closed); commercial licenses available for OEM/white-label and hosted/SaaS . **Best for**: small and mid-sized manufacturers (woodworking, metal fabrication, plastics, assembly) wanting free, tablet-ready MES with production tracking and OEE—accepting AGPL obligations or commercial licensing.
-
-
-
-- **[Carbon](https://github.com/crbnos/carbon)**  
-
-  **Open-source ERP, MES, and QMS for manufacturing**—AGPL-3.0 monorepo designed for complex assembly, contract manufacturing, and configure-to-order . **Features**: ERP, MES, QMS, custom fields, nested BoM, traceability, MRP, configurator, capacity planning, simulation, accounting, API, webhooks, and **MCP Client/Server** for AI agent integration . **Architecture**: Turborepo monorepo with separate `erp` and `mes` apps; Supabase database/auth; Redis cache; Inngest jobs . **Technical highlights**: unified auth and permissions across apps, full-stack type safety, realtime database subscriptions, ABAC and RBAC, row-level security, composable user groups, and dependency graph for operations . **Licensing**: AGPL-3.0—private repository use requires a commercial license . **Best for**: manufacturers wanting an integrated ERP+MES+QMS platform with API-first extensibility and MCP support—accepting AGPL obligations or commercial licensing.
-
-
-
-- **[qcadoo MES](https://github.com/qcadoo/mes)**  
-
-  **Open-source production management for small and medium companies**—AGPLv3, combining functions of large ERP systems adapted for SMEs . **Community vs. commercial**: Community version is open source; **commercial version adds full support, SaaS deployment, REST API, ERP/SCADA integrations, and advanced features like Gantt planning, warehouse material flow, and maintenance planning** . **Best for**: SMEs wanting an open-source MES foundation—accepting that REST API and advanced planning require the commercial edition.
+- **[OpenMES](https://github.com/Mes-Open/OpenMes)** [![GitHub stars](https://img.shields.io/github/stars/Mes-Open/OpenMes?style=social&color=white)](https://github.com/Mes-Open/OpenMes/stargazers)  
+  **Open-source, self-hosted MES for small and mid-sized manufacturers**—AGPL-3.0, Laravel + PostgreSQL, single-command Docker deployment. Includes drag-and-drop Gantt production planner, work order & batch tracking, Andon issue system, real-time OEE dashboard, immutable audit logs, and ISA-95 alignment with MQTT, Modbus TCP, and OPC UA connectivity.
 
 
 
@@ -140,7 +173,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -158,7 +191,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -175,6 +208,20 @@ Star the repo if you find it useful!
 - **Carbon's MCP Client/Server enables AI agent integration**: This is a differentiator for teams wanting agentic manufacturing workflows—but it is part of an AGPL-3.0 codebase requiring commercial licensing for private use .
 
 
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Manufacturing-Execution-System-Mes&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Manufacturing-Execution-System-Mes**! 🙏 If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new MES tools
+- 📢 **Share** it with your manufacturing, IIoT, and operations network
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
