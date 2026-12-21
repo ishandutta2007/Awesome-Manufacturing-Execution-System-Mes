@@ -139,22 +139,22 @@ Thank you for exploring **Awesome-Manufacturing-Execution-System-Mes**! 🙏 If 
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   **Open-source ERP with built-in Manufacturing & MES modules**—GPL-3.0, Python/Frappe + MariaDB. Covers Bills of Materials (BoM), work orders, job cards, workstation scheduling, capacity planning, quality inspection, and real-time shop-floor tracking.
 
-- **[FUXA](https://github.com/frangoteam/FUXA)** [![GitHub stars](https://img.shields.io/github/stars/frangoteam/FUXA?style=social&color=white)](https://github.com/frangoteam/FUXA/stargazers)  
+- **[FUXA](https://github.com/frangoteam/FUXA)** [![GitHub_Stars](https://img.shields.io/github/stars/frangoteam/FUXA?style=social&color=white)](https://github.com/frangoteam/FUXA/stargazers)  
   **Open-source web-based Process Visualization (SCADA/HMI/Dashboard)**—MIT, Node.js + Angular. Connects to PLCs and industrial devices via OPC UA, Modbus, MQTT, and S7 to build real-time shop-floor dashboards and MES-adjacent operator interfaces.
 
-- **[Carbon](https://github.com/crbnos/carbon)** [![GitHub stars](https://img.shields.io/github/stars/crbnos/carbon?style=social&color=white)](https://github.com/crbnos/carbon/stargazers)  
+- **[Carbon](https://github.com/crbnos/carbon)** [![GitHub_Stars](https://img.shields.io/github/stars/crbnos/carbon?style=social&color=white)](https://github.com/crbnos/carbon/stargazers)  
   **Open-source ERP, MES, and QMS for manufacturing**—AGPL-3.0 monorepo designed for complex assembly, contract manufacturing, and configure-to-order. Features ERP, MES, QMS, nested BoM, traceability, MRP, capacity planning, API, webhooks, and **MCP Client/Server** for AI agent integration.
 
-- **[qcadoo MES](https://github.com/qcadoo/mes)** [![GitHub stars](https://img.shields.io/github/stars/qcadoo/mes?style=social&color=white)](https://github.com/qcadoo/mes/stargazers)  
+- **[qcadoo MES](https://github.com/qcadoo/mes)** [![GitHub_Stars](https://img.shields.io/github/stars/qcadoo/mes?style=social&color=white)](https://github.com/qcadoo/mes/stargazers)  
   **Open-source production management for small and medium companies**—AGPLv3, combining functions of large ERP systems adapted for SMEs. Community version is open source; commercial version adds full support, SaaS deployment, REST API, ERP/SCADA integrations, Gantt planning, and maintenance planning.
 
-- **[WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2)** [![GitHub stars](https://img.shields.io/github/stars/SMEWebify/WebErpMesv2?style=social&color=white)](https://github.com/SMEWebify/WebErpMesv2/stargazers)  
+- **[WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2)** [![GitHub_Stars](https://img.shields.io/github/stars/SMEWebify/WebErpMesv2?style=social&color=white)](https://github.com/SMEWebify/WebErpMesv2/stargazers)  
   **Open-source ERP & MES tailored for sheet metal, machining, and mold shops**—React + Laravel + PostgreSQL. Covers quote-to-invoice workflows, routings, BOMs, shop-floor tracking, finite-capacity planning, and quality tracking.
 
-- **[OpenMES](https://github.com/Mes-Open/OpenMes)** [![GitHub stars](https://img.shields.io/github/stars/Mes-Open/OpenMes?style=social&color=white)](https://github.com/Mes-Open/OpenMes/stargazers)  
+- **[OpenMES](https://github.com/Mes-Open/OpenMes)** [![GitHub_Stars](https://img.shields.io/github/stars/Mes-Open/OpenMes?style=social&color=white)](https://github.com/Mes-Open/OpenMes/stargazers)  
   **Open-source, self-hosted MES for small and mid-sized manufacturers**—AGPL-3.0, Laravel + PostgreSQL, single-command Docker deployment. Includes drag-and-drop Gantt production planner, work order & batch tracking, Andon issue system, real-time OEE dashboard, immutable audit logs, and ISA-95 alignment with MQTT, Modbus TCP, and OPC UA connectivity.
 
 
